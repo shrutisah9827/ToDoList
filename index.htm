@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="light-mode">
+    <div class="container">
+        <!-- Header with title and dark mode toggle -->
+        <div class="header">
+            <h1>📝 My Todo List</h1>
+            <button class="dark-mode-toggle" onclick="toggleDarkMode()">🌙 Dark Mode</button>
+        </div>
+
+        <!-- Task counter -->
+        <div class="task-counter" id="task-counter">
+            You have 0 tasks
+        </div>
+        <!-- Progress Bar -->
+        <div id="progress-bar-container">
+            <div id="progress-bar">
+            </div>
+        </div>
+
+
+        <!-- Search box -->
+        <input type="text" id="search-box" placeholder="🔍 Search tasks..." oninput="filterTasks()">
+
+        <!-- Input area for new tasks -->
+        <div class="input-row">
+            <input type="text" id="input-box" placeholder="Enter a new task...">
+            <input type="date" id="task-date" />
+            <button class="add-btn" onclick="addTask()">Add</button>
+        </div>
+
+        <!-- Clear all button -->
+        <button class="clear-all-btn" onclick="clearAllTasks()">🗑️ Clear All Tasks</button>
+
+        <!-- List of tasks will appear here -->
+        <ul id="list-container"></ul>
+    </div>
+
+    <script src="script.js">
+    </script>
+</body>
+
+</html>
